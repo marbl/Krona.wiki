@@ -19,11 +19,11 @@ Krona allows hierarchical data to be explored with zoomable pie charts. Krona ch
     * [PhymmBL](http://www.cbcb.umd.edu/software/phymm/) classification of MetaHIT human gut sample MH0072 \[[Qin et al.](http://www.ncbi.nlm.nih.gov/pubmed/20203603)]
         * ![o](http://marbl.github.io/Krona/img/favicon16.png) [Taxonomic abundance](http://marbl.github.io/Krona/examples/phymmbl.krona.html?collapse=false&color=true&key=false), colored by classification confidence
     * [METAREP](http://jcvi.org/metarep/) vertical profile of South Pacific Gyre bacterioplankton \[[Pham et al.](http://www.ncbi.nlm.nih.gov/pubmed/18494796)]
-        * ![o](http://krona.sourceforge.net/img/favicon16.png) [Taxonomic abundance](http://marbl.github.io/Krona/examples/metarep-blast.krona.html), based on BLAST hits
+        * ![o](http://marbl.github.io/Krona/img/favicon16.png) [Taxonomic abundance](http://marbl.github.io/Krona/examples/metarep-blast.krona.html), based on BLAST hits
         * ![o](http://marbl.github.io/Krona/img/favicon16.png) [Functional abundance](http://marbl.github.io/Krona/examples/metarep-ec.krona.html), based on EC (Enzyme Commission) numbers of annotations 
     * [MG-RAST](http://metagenomics.nmpdr.org/) classification of acid mine drainage biofilm metagenomes \[[Tyson et al.](http://www.ncbi.nlm.nih.gov/pubmed/14961025?dopt=Abstract&holding=npg)]
         * ![o](http://marbl.github.io/Krona/img/favicon16.png) [Taxonomic abundance](http://marbl.github.io/Krona/examples/mg-rast.krona.html)
-        * ![o](http://krona.sourceforge.net/img/favicon16.png) [Functional abundance](http://krona.sourceforge.net/examples/mg-rast.func.krona.html)
+        * ![o](http://marbl.github.io/Krona/img/favicon16.png) [Functional abundance](http://marbl.github.io/Krona/examples/mg-rast.func.krona.html)
 
 ####Tools that use Krona####
 * [PhyloSift](http://phylosift.wordpress.com/) - phylogeny-driven metagenomic classification and comparision
