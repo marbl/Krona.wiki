@@ -1,9 +1,9 @@
 <img src="http://marbl.github.io/Krona/img/logo.png"/>
 
-Krona allows hierarchical data to be explored with zoomable pie charts. Krona charts can be created using an <a href="https://sourceforge.net/p/krona/wiki/ExcelTemplate/">Excel template</a> or <a href="https://sourceforge.net/p/krona/wiki/KronaTools/">KronaTools</a>, which includes support for several bioinformatics tools and raw data formats. The charts can be viewed with a recent version of any major web browser (see <a href="https://sourceforge.net/p/krona/wiki/Browser%20support">Browser support</a>).
+Krona allows hierarchical data to be explored with zoomable pie charts. Krona charts can be created using an [Excel template](ExcelTemplate) or [KronaTools](KronaTools), which includes support for several bioinformatics tools and raw data formats. The charts can be viewed with a recent version of any major web browser (see [Browser support](Browser support)).
 
-<a href="http://krona.sourceforge.net/img/screen_mgrast.png"><img style="border:solid black 1px" src="http://krona.sourceforge.net/img/thumb_mgrast.png"/></a>
-<a href="http://krona.sourceforge.net/img/screen_phymmbl.png"><img style="border:solid black 1px" src="http://krona.sourceforge.net/img/thumb_phymmbl.png"/></a>
+<a href="http://marbl.github.io/Krona/img/screen_mgrast.png"><img style="border:solid black 1px" src="http://marbl.github.io/Krona/img/thumb_mgrast.png"/></a>
+<a href="http://marbl.github.io/Krona/img/screen_phymmbl.png"><img style="border:solid black 1px" src="http://marbl.github.io/Krona/img/thumb_phymmbl.png"/></a>
 
 ####Publication####
 * [Ondov BD, Bergman NH, and Phillippy AM. Interactive metagenomic visualization in a Web browser. BMC Bioinformatics. 2011 Sep 30; 12(1):385.](http://www.ncbi.nlm.nih.gov/pubmed/21961884)
