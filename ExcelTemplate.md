@@ -6,7 +6,7 @@
 * Mac: Microsoft Office:Mac 2011
 
 ####Installing####
-1. Download and unzip the [archive](https://sourceforge.net/projects/krona/files/Excel%20template%20%28Windows%2C%20Mac%20with%20MS%20Office%29/).
+1. Download and unzip the [archive](Downloads).
 * Run the appropriate installer.
     * Windows: <code>install_Windows.vbs</code>
     * Mac: <code>install_Mac.app</code>
