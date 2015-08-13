@@ -5,6 +5,14 @@ Krona allows hierarchical data to be explored with zoomable pie charts. Krona ch
 <a href="http://marbl.github.io/Krona/img/screen_mgrast.png"><img style="border:solid black 1px" src="http://marbl.github.io/Krona/img/thumb_mgrast.png"/></a>
 <a href="http://marbl.github.io/Krona/img/screen_phymmbl.png"><img style="border:solid black 1px" src="http://marbl.github.io/Krona/img/thumb_phymmbl.png"/></a>
 
+**[Downloads](Downloads)**
+&bull;
+**[Help](Help)**
+&bull;
+**[Updates](../releases)**
+&bull;
+**[Feedback](../issues)**
+
 ####Publication####
 * [Ondov BD, Bergman NH, and Phillippy AM. Interactive metagenomic visualization in a Web browser. BMC Bioinformatics. 2011 Sep 30; 12(1):385.](http://www.ncbi.nlm.nih.gov/pubmed/21961884)
 
@@ -44,13 +52,3 @@ Krona allows hierarchical data to be explored with zoomable pie charts. Krona ch
     * Krona can create charts from XML, and charts can contain custom HTML with links to other pages.  This allows straightforward integration with custom applications.
     * The use of web technologies makes it easy to include Krona charts in existing web pages.
     * Krona can render SVG snapshots for printing or publication.
-
-####Help####
-* [Browsing Krona charts](Browsing Krona charts)
-* Creating Krona charts
-    * [KronaTools](KronaTools) - a set of scripts to create Krona charts from several Bioinformatics tools as well as from text and XML files.
-    * [ExcelTemplate](ExcelTemplate) - allows Windows and Mac users to create charts from custom data within Microsoft Excel (Excel 2011 required for Mac).
-* [Discussion](https://sourceforge.net/p/krona/discussion/help/)
-* [How to cite](How to cite)
-
-####[Updates](../releases)####
