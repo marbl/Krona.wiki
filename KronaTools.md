@@ -6,5 +6,5 @@
 * [Importing NCBI Taxonomy IDs](Importing NCBI Taxonomy IDs)
 * Importing text (explicit lineages) or XML (explicit hierarchies and attributes)
     * [Importing text and XML data](Importing text and XML data)
-* [Local and remote charts](Local and remote charts)
-* [Changing chart defaults](Changing chart defaults)
+* [Remote Krona resources](Remote Krona resources)
+* [Changing chart viewing defaults](Changing chart viewing defaults)
