@@ -1,6 +1,11 @@
 <table style="width:100%">
  <tr>
-  <td colspan="2">
+  <td>
+<img src="http://marbl.github.io/Krona/img/logo.png"/>
+  </td>
+ </tr>
+ <tr>
+  <td>
 Krona allows hierarchical data to be explored with zoomable pie charts. Krona charts can be created using an <a href="https://sourceforge.net/p/krona/wiki/ExcelTemplate/">Excel template</a> or <a href="https://sourceforge.net/p/krona/wiki/KronaTools/">KronaTools</a>, which includes support for several bioinformatics tools and raw data formats. The charts can be viewed with a recent version of any major web browser (see <a href="https://sourceforge.net/p/krona/wiki/Browser%20support">Browser support</a>).
   </td>
  </tr>
