@@ -10,19 +10,19 @@ Krona allows hierarchical data to be explored with zoomable pie charts. Krona ch
 
 ####Examples####
 * Miscellaneous
-    * ![o](http://krona.sourceforge.net/img/favicon16.png) [Nutrition facts](http://krona.sourceforge.net/examples/xml.krona.html) for granola
-    * ![o](http://krona.sourceforge.net/img/favicon16.png) [Disk usage](http://krona.sourceforge.net/examples/du.krona.html) for a folder 
+    * ![o](http://marbl.github.io/Krona/img/favicon16.png) [Nutrition facts](http://marbl.github.io/Krona/examples/xml.krona.html) for granola
+    * ![o](http://marbl.github.io/Krona/img/favicon16.png) [Disk usage](http://marbl.github.io/Krona/examples/du.krona.html) for a folder 
 * Metagenomics
     * [RDP](http://rdp.cme.msu.edu/) classification of 16s reads from <i>Moving pictures of the human microbiome</i> \[[Caporaso et al.](http://www.ncbi.nlm.nih.gov/pubmed/21624126)]
-        * ![o](http://krona.sourceforge.net/img/favicon16.png) [Taxonomic abundance](http://krona.sourceforge.net/examples/rdp.krona.html) of skin microbiome samples for 4 consecutive days, with optional coloring by classification confidence
-        * ![o](http://krona.sourceforge.net/img/favicon16.png) [Comparison of taxonomic abundance](http://krona.sourceforge.net/examples/rdp.comp.krona.html) in skin microbiome samples from two individuals on the same day, with optional coloring by RDP Library Comparison significance values
+        * ![o](http://marbl.github.io/Krona/img/favicon16.png) [Taxonomic abundance](http://marbl.github.io/Krona/examples/rdp.krona.html) of skin microbiome samples for 4 consecutive days, with optional coloring by classification confidence
+        * ![o](http://marbl.github.io/Krona/img/favicon16.png) [Comparison of taxonomic abundance](http://marbl.github.io/Krona/examples/rdp.comp.krona.html) in skin microbiome samples from two individuals on the same day, with optional coloring by RDP Library Comparison significance values
     * [PhymmBL](http://www.cbcb.umd.edu/software/phymm/) classification of MetaHIT human gut sample MH0072 \[[Qin et al.](http://www.ncbi.nlm.nih.gov/pubmed/20203603)]
-        * ![o](http://krona.sourceforge.net/img/favicon16.png) [Taxonomic abundance](http://krona.sourceforge.net/examples/phymmbl.krona.html?collapse=false&color=true&key=false), colored by classification confidence
+        * ![o](http://marbl.github.io/Krona/img/favicon16.png) [Taxonomic abundance](http://marbl.github.io/Krona/examples/phymmbl.krona.html?collapse=false&color=true&key=false), colored by classification confidence
     * [METAREP](http://jcvi.org/metarep/) vertical profile of South Pacific Gyre bacterioplankton \[[Pham et al.](http://www.ncbi.nlm.nih.gov/pubmed/18494796)]
-        * ![o](http://krona.sourceforge.net/img/favicon16.png) [Taxonomic abundance](http://krona.sourceforge.net/examples/metarep-blast.krona.html), based on BLAST hits
-        * ![o](http://krona.sourceforge.net/img/favicon16.png) [Functional abundance](http://krona.sourceforge.net/examples/metarep-ec.krona.html), based on EC (Enzyme Commission) numbers of annotations 
+        * ![o](http://krona.sourceforge.net/img/favicon16.png) [Taxonomic abundance](http://marbl.github.io/Krona/examples/metarep-blast.krona.html), based on BLAST hits
+        * ![o](http://marbl.github.io/Krona/img/favicon16.png) [Functional abundance](http://marbl.github.io/Krona/examples/metarep-ec.krona.html), based on EC (Enzyme Commission) numbers of annotations 
     * [MG-RAST](http://metagenomics.nmpdr.org/) classification of acid mine drainage biofilm metagenomes \[[Tyson et al.](http://www.ncbi.nlm.nih.gov/pubmed/14961025?dopt=Abstract&holding=npg)]
-        * ![o](http://krona.sourceforge.net/img/favicon16.png) [Taxonomic abundance](http://krona.sourceforge.net/examples/mg-rast.krona.html)
+        * ![o](http://marbl.github.io/Krona/img/favicon16.png) [Taxonomic abundance](http://marbl.github.io/Krona/examples/mg-rast.krona.html)
         * ![o](http://krona.sourceforge.net/img/favicon16.png) [Functional abundance](http://krona.sourceforge.net/examples/mg-rast.func.krona.html)
 
 ####Tools that use Krona####
