@@ -53,4 +53,4 @@ Krona allows hierarchical data to be explored with zoomable pie charts. Krona ch
 * [Discussion](https://sourceforge.net/p/krona/discussion/help/)
 * [How to cite](How to cite)
 
-####[Updates](https://sourceforge.net/p/krona/blog/)####
+####[Updates](../releases)####
