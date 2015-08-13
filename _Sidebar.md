@@ -1,5 +1,4 @@
 * **[Downloads](Downloads)**
-* **[Help](Help)**
-    * **[KronaTools](KronaTools)**
-    * **[ExcelTemplate](ExcelTemplate)**
+* **[Help (KronaTools)](KronaTools)**
+* **[Help (ExcelTemplate)](ExcelTemplate)**
 * **[Feedback](../issues)**
