@@ -17,7 +17,7 @@ Some tools rely on NCBI taxonomy:
 
 To use these tools, <code>updateTaxonomy.sh</code> must be run after installing. This will install the local taxonomy database, which uses about 4 GB of space and requires an additional 12 GB of scratch space during installation.  It can also be run later to keep the local database up to date with NCBI.
 
-* [curl](http://curl.haxx.se), which is included in OS X and some Linux distributions, is required for automatic downloads.
+* [curl](http://curl.haxx.se), which is included in OS X and most Linux distributions, is required for automatic downloads.
 * To install the taxonomy database in a location other than the one used during installation (see <code>install.pl</code> options above), the full path to the custom directory can be given as an argument to <code>updateTaxonomy.sh</code> (e.g. <code>./updateTaxonomy.sh /path/to/taxonomy</code>). The custom taxonomy can then be used during import by specifying <code>-tax /path/to/taxonomy</code> to the import command being used.
 * For installations with no internet connection:
     1. Download these files from [ftp://ftp.ncbi.nih.gov/pub/taxonomy](ftp://ftp.ncbi.nih.gov/pub/taxonomy):
