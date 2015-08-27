@@ -14,4 +14,4 @@ The following variables are currently supported:
 
 Example:
 
-* [http://krona.sourceforge.net/examples/phymmbl.krona.html?collapse=false&color=true&key=false](http://krona.sourceforge.net/examples/phymmbl.krona.html?collapse=false&color=true&key=false)
+* [http://marbl.github.io/Krona/examples/phymmbl.krona.html?collapse=false&color=true&key=false](http://marbl.github.io/Krona/examples/phymmbl.krona.html?collapse=false&color=true&key=false)
