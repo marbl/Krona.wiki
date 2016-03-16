@@ -7,7 +7,7 @@ NOTE: For script usage information, any script can be run without parameters.
 
 #XML#
 * Further control over the chart can be gained by importing an XML file with <code>ktImportXML</code>.  This allows custom information about each node (wedge), including links, to be shown when the node is selected.  It also allows customized coloring of the chart.
-* [Krona 1.1 XML Specification]
-* [Krona 2.0 XML Specification]
+* [Krona 1.1 XML Specification](Krona 1.1 XML Specification)
+* [Krona 2.0 XML Specification](Krona 2.0 XML Specification)
 * [Example xml file](http://krona.sourceforge.net/examples/xml.txt)
 * [Example Krona chart](http://krona.sourceforge.net/examples/xml.krona.html)
