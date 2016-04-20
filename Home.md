@@ -23,7 +23,7 @@ Krona allows hierarchical data to be explored with zoomable pie charts. Krona ch
 * Metagenomics
     * [RDP](http://rdp.cme.msu.edu/) classification of 16s reads from <i>Moving pictures of the human microbiome</i> \[[Caporaso et al.](http://www.ncbi.nlm.nih.gov/pubmed/21624126)]
         * ![o](http://marbl.github.io/Krona/img/favicon16.png) [Taxonomic abundance](http://marbl.github.io/Krona/examples/rdp.krona.html) of skin microbiome samples for 4 consecutive days, with optional coloring by classification confidence
-        * ![o](http://marbl.github.io/Krona/img/favicon16.png) [Comparison of taxonomic abundance](http://marbl.github.io/Krona/examples/rdp.comp.krona.html) in skin microbiome samples from two individuals on the same day, with optional coloring by RDP Library Comparison significance values
+        * ![o](http://marbl.github.io/Krona/img/favicon16.png) [Comparison of taxonomic abundance](http://marbl.github.io/Krona/examples/rdp.comp.krona.html?color=true) in skin microbiome samples from two individuals on the same day, with optional coloring by RDP Library Comparison significance values
     * [PhymmBL](http://www.cbcb.umd.edu/software/phymm/) classification of MetaHIT human gut sample MH0072 \[[Qin et al.](http://www.ncbi.nlm.nih.gov/pubmed/20203603)]
         * ![o](http://marbl.github.io/Krona/img/favicon16.png) [Taxonomic abundance](http://marbl.github.io/Krona/examples/phymmbl.krona.html?collapse=false&color=true&key=false), colored by classification confidence
     * [METAREP](http://jcvi.org/metarep/) vertical profile of South Pacific Gyre bacterioplankton \[[Pham et al.](http://www.ncbi.nlm.nih.gov/pubmed/18494796)]
