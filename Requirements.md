@@ -1,7 +1,7 @@
 ###Supported operating systems###
 ![OS X](http://krona.sourceforge.net/img/apple-logo.png) ![Linux](http://krona.sourceforge.net/img/linux-logo.png)
 
-* Krona tools can be installed on Unix-like operating systems, including OS X and Linux.
+* KronaTools can be installed on Unix-like operating systems, including OS X and Linux.
 * It may be possible to modify the scripts to work in Windows with Perl installed.  However, this is unsupported.
 
 ###Input data###
