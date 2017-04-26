@@ -1,6 +1,6 @@
 Click the Snapshot button to open a new window with the current view rendered in SVG (Scalable Vector Graphics) format.  SVG is a vectorized format, meaning it can be expanded without losing detail, making it ideal for printing and publication.  To save the snapshot to a file, use the browser's Save function or print to a PDF (if available).  Unfortunately, various web browsers handle the snapshots differently (see below).
 
-#####Snapshot browser compatibility#####
+##### Snapshot browser compatibility
 
 <table style="width:100%">
 <tr><td><strong>browser</strong></td><td><strong>view</strong></td><td><strong>save</strong></td><td><strong>print</strong></td><td><strong>notes</strong></td></tr>
