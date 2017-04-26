@@ -1,6 +1,6 @@
-* [Browser support](Browser support)
-* [Getting around](Getting around)
-* [Customizing the view](Customizing the view)
-* [Taking snapshots](Taking snapshots)
-* [Performance](Performance)
-* [How to cite](How to cite)
+* [[Browser support | Browser support]]
+* [[Getting around | Getting around]]
+* [[Customizing the view | Customizing the view]]
+* [[Taking snapshots | Taking snapshots]]
+* [[Performance  | Performance]]
+* [[How to cite  | How to cite]]
