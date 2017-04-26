@@ -1,18 +1,18 @@
-#####The Krona Excel template allows Windows and Mac users to create Krona charts with Microsoft Excel.#####
+##### The Krona Excel template allows Windows and Mac users to create Krona charts with Microsoft Excel.
 
 
-####Requirements####
+#### Requirements
 * Windows: Microsoft Office 97
 * Mac: Microsoft Office:Mac 2011
 
-####Installing####
+#### Installing
 1. Download and unzip the [archive](Downloads).
 * Run the appropriate installer.
     * Windows: <code>install_Windows.vbs</code>
     * Mac: <code>install_Mac.app</code>
 * Once installation is complete, the archive and the unzipped files can be deleted.
 
-####Creating a chart####
+#### Creating a chart
 1. Create a new workbook from the Krona template.
     * Depending on your version of Excel, templates may be accessed from the New Workbook window or directly from the File menu.
     * The Krona template will appear in "My templates".
@@ -24,5 +24,5 @@
     * Categories - Names of the wedges to add to, starting from the highest level.  Any number of categories can be listed.
 * Click "Create chart".
 
-####Saving the Workbook####
+#### Saving the Workbook
 * Save the Workbook as "Excel Macro-Enabled Workbook (.xlsm)".
