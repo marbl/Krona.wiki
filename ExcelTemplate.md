@@ -2,8 +2,8 @@
 
 
 #### Requirements
-* Windows: Microsoft Office 97
-* Mac: Microsoft Office:Mac 2011
+* Windows: Microsoft Office 97 or later
+* Mac: Microsoft Office:Mac 2011 or later
 
 #### Installing
 1. Download and unzip the [archive](Downloads).
