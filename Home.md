@@ -1,4 +1,4 @@
-<img src="http://marbl.github.io/Krona/img/logo.png"/ width="189" height="59">
+<img src="http://marbl.github.io/Krona/img/logo.png" width="189" height="59">
 
 Krona allows hierarchical data to be explored with zooming, multi-layered pie charts. Krona charts can be created using an [Excel template](ExcelTemplate) or [KronaTools](KronaTools), which includes support for several bioinformatics tools and raw data formats. The interactive charts are self-contained and can be viewed with any modern web browser (see [Browser support](Browser support)).
 
@@ -13,10 +13,10 @@ Krona allows hierarchical data to be explored with zooming, multi-layered pie ch
 &bull;
 **[Feedback](../issues)**
 
-####Publication####
+#### Publication
 * [Ondov BD, Bergman NH, and Phillippy AM. Interactive metagenomic visualization in a Web browser. BMC Bioinformatics. 2011 Sep 30; 12(1):385.](http://www.ncbi.nlm.nih.gov/pubmed/21961884)
 
-####Examples####
+#### Examples
 * Miscellaneous
     * ![o](http://marbl.github.io/Krona/img/favicon16.png) [Nutrition facts](http://marbl.github.io/Krona/examples/xml.krona.html) for granola
     * ![o](http://marbl.github.io/Krona/img/favicon16.png) [Disk usage](http://marbl.github.io/Krona/examples/du.krona.html) for a folder 
@@ -33,7 +33,7 @@ Krona allows hierarchical data to be explored with zooming, multi-layered pie ch
         * ![o](http://marbl.github.io/Krona/img/favicon16.png) [Taxonomic abundance](http://marbl.github.io/Krona/examples/mg-rast.krona.html)
         * ![o](http://marbl.github.io/Krona/img/favicon16.png) [Functional abundance](http://marbl.github.io/Krona/examples/mg-rast.func.krona.html)
 
-####Tools that use Krona####
+#### Tools that use Krona
 * [PhyloSift](http://phylosift.wordpress.com/) - phylogeny-driven metagenomic classification and comparision
 * [metAMOS](https://github.com/treangen/metAMOS/wiki) - metagenomic assembly and classification pipeline
 * [MGTAXA](http://mgtaxa.jcvi.org/) - metagenomic classification server
@@ -41,7 +41,7 @@ Krona allows hierarchical data to be explored with zooming, multi-layered pie ch
 * [PhymmBL](http://www.cbcb.umd.edu/software/phymm/) - metagenomic classification
 * [MG-RAST](http://metagenomics.anl.gov/metagenomics.cgi?page=Home) - metagenomics analysis server
 
-####Features####
+#### Features
 * **Animation**
     * Krona uses HTML5 to create animated transitions when zooming in and out.
 * **Portability**
