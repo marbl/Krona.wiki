@@ -2,7 +2,7 @@
 
 * [Requirements](Requirements)
 * [Installing](Installing)
-* [Importing from supported tools](Importing from supported tools)
+* [[Importing from supported tools | Importing from supported tools]]
 * [Importing NCBI Taxonomy IDs](Importing NCBI Taxonomy IDs)
 * Importing text (explicit lineages) or XML (explicit hierarchies and attributes)
     * [Importing text and XML data](Importing text and XML data)
