@@ -47,9 +47,7 @@ To use these tools, <code>updateAccessions.sh</code> must be run after installin
                 * [`dead_nucl.accession2taxid.gz`](ftp://ftp.ncbi.nih.gov/pub/taxonomy/accession2taxid/dead_nucl.accession2taxid.gz)
                 * [`dead_prot.accession2taxid.gz`](ftp://ftp.ncbi.nih.gov/pub/taxonomy/accession2taxid/dead_prot.accession2taxid.gz)
                 * [`dead_wgs.accession2taxid.gz`](ftp://ftp.ncbi.nih.gov/pub/taxonomy/accession2taxid/dead_wgs.accession2taxid.gz)
-                * [`nucl_est.accession2taxid.gz`](ftp://ftp.ncbi.nih.gov/pub/taxonomy/accession2taxid/nucl_est.accession2taxid.gz)
                 * [`nucl_gb.accession2taxid.gz`](ftp://ftp.ncbi.nih.gov/pub/taxonomy/accession2taxid/nucl_gb.accession2taxid.gz)
-                * [`nucl_gss.accession2taxid.gz`](ftp://ftp.ncbi.nih.gov/pub/taxonomy/accession2taxid/nucl_gss.accession2taxid.gz)
                 * [`nucl_wgs.accession2taxid.gz`](ftp://ftp.ncbi.nih.gov/pub/taxonomy/accession2taxid/nucl_wgs.accession2taxid.gz)
                 * [`prot.accession2taxid.gz`](ftp://ftp.ncbi.nih.gov/pub/taxonomy/accession2taxid/prot.accession2taxid.gz)
     2. Transfer the source files from the internet-connected computer to the
