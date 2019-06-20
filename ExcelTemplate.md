@@ -6,11 +6,7 @@
 * Mac: Microsoft Office:Mac 2011 or later
 
 #### Installing
-1. Download and unzip the [archive](Downloads).
-* Run the appropriate installer.
-    * Windows: <code>install_Windows.vbs</code>
-    * Mac: <code>install_Mac.app</code>
-* Once installation is complete, the archive and the unzipped files can be deleted.
+The Krona.xltm file can simply be unzipped and opened. If desired, it can be placed in the Excel templates folder for easier access from within Excel; this location varies by Excel platform and version.
 
 #### Creating a chart
 1. Create a new workbook from the Krona template.
