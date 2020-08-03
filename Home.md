@@ -39,6 +39,7 @@ Krona allows hierarchical data to be explored with zooming, multi-layered pie ch
 * [PhymmBL](http://www.cbcb.umd.edu/software/phymm/) - metagenomic classification
 * [MG-RAST](http://metagenomics.anl.gov/metagenomics.cgi?page=Home) - metagenomics analysis server
 * [BacDive](https://bacdive.dsmz.de/isolation-sources) - bacterial isolation source search
+* [Prophane](https://prophane.de/) - metaproteomics analysis pipeline
 
 #### Features
 * **Animation**
