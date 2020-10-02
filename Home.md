@@ -5,7 +5,7 @@ Krona allows hierarchical data to be explored with zooming, multi-layered pie ch
 <a href="http://marbl.github.io/Krona/img/screen_mgrast.png"><img src="http://marbl.github.io/Krona/img/thumb_mgrast.png" width="210" height="167"/></a>
 <a href="http://marbl.github.io/Krona/img/screen_phymmbl.png"><img src="http://marbl.github.io/Krona/img/thumb_phymmbl.png" width="210" height="167"/></a>
 
-**[Downloads](../../releases)**
+**[Downloads](../releases)**
 &bull;
 **[Help](Help)**
 &bull;
