@@ -1,3 +1,4 @@
+```
 <krona>
 	<attributes magnitude="grams">
 		<attribute display="Grams">grams</attribute>
@@ -43,3 +44,4 @@
 		</node>
 	</node>
 </krona>
+```
