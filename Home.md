@@ -1,4 +1,4 @@
-<img src="http://marbl.github.io/Krona/img/logo.png" width="189" height="59">
+# ## ### <img src="http://marbl.github.io/Krona/img/logo.png" width="189" height="59">
 
 Krona allows hierarchical data to be explored with zooming, multi-layered pie charts. Krona charts can be created using an [Excel template](https://github.com/marbl/Krona/wiki/ExcelTemplate) or [KronaTools](https://github.com/marbl/Krona/wiki/KronaTools), which includes support for several bioinformatics tools and raw data formats. The interactive charts are self-contained and can be viewed with any modern web browser (see [Browser support](Browser-support)).
 
