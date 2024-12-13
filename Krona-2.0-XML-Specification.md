@@ -4,7 +4,7 @@
 		<attribute display="Grams">grams</attribute>
 		<attribute display="% Daily Value">dva</attribute>
 	</attributes>
-	<color attribute="grams" valueStart="0" valueEnd="55" hueStart="120" hueEnd="240"></color>
+	<color attribute="grams" valueStart="0" valueEnd="39" hueStart="120" hueEnd="240"></color>
 	<datasets>
 		<dataset>Brand X</dataset>
 		<dataset>Brand Y</dataset>
